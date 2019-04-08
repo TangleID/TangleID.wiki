@@ -1,6 +1,6 @@
 ### Register Identity to Tangle
 
-Register the identity to the Tangle.
+Register identity to Tangle.
 
 ```
 POST /api/did
