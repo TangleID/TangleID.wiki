@@ -17,7 +17,7 @@ POST /api/did
 
 ```json
 {
-  "publicKey": "-----BEGIN PUBLIC KEY-----\n-----END PUBLIC KEY-----\n"
+  "publicKey": "-----BEGIN PUBLIC KEY-----\n...-----END PUBLIC KEY-----\n"
 }
 ```
 
