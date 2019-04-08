@@ -1,0 +1,3 @@
+- Reference
+  - [Register Identity to Tangle](Register-Identity-to-Tangle)
+  - [Resolve Identity from Tangle](Resolve-Identity-from-Tangle)
