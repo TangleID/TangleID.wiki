@@ -22,3 +22,11 @@ GET /api/did/:did
   ]
 }
 ```
+
+#### Example
+
+```bash
+$ curl -X GET \
+  https://demokits.biilabs.io/api/did/did:tangleid:Miq5tMGiQ9KPiZYxkmeaFCggpATWriRQBonX32jkSpb8AX3PB3TuRPn9mNHuQjtcVtXcTkmb6M \
+  -H 'cache-control: no-cache'
+```
