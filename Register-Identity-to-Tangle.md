@@ -45,9 +45,8 @@ POST /api/did
 #### Example
 
 ```bash
-$ curl -X POST \
+curl -X POST \
   https://demokits.biilabs.io/api/did \
   -H 'Content-Type: application/x-www-form-urlencoded' \
-  -H 'cache-control: no-cache' \
-  -d publicKeyPem=-----BEGIN%20PUBLIC%20KEY-----%0AMIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC6TYAiJ87nyRyzfW9y1F9hRA9O%0AZFQzHEj77CFzKkJ2FwbY7yCs4ErzbC5vTULOO5nfxr4c9csPee%2FOiM71NFrdxYu6%0AOaqQE5%2Bnl2hbatkqCX%2FD3lt3EjjGtwBZXQs5oo4pU5EbGIA6%2BGOjxQtmbheW7GJP%0A76VGR8pYEmNWqzT5WwIDAQAB%0A-----END%20PUBLIC%20KEY-----%0A
+  -d publicKey=-----BEGIN%20PUBLIC%20KEY-----%0AMIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC6TYAiJ87nyRyzfW9y1F9hRA9O%0AZFQzHEj77CFzKkJ2FwbY7yCs4ErzbC5vTULOO5nfxr4c9csPee%2FOiM71NFrdxYu6%0AOaqQE5%2Bnl2hbatkqCX%2FD3lt3EjjGtwBZXQs5oo4pU5EbGIA6%2BGOjxQtmbheW7GJP%0A76VGR8pYEmNWqzT5WwIDAQAB%0A-----END%20PUBLIC%20KEY-----%0A
 ```
