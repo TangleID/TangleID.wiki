@@ -1,6 +1,8 @@
 ### Register Identity to Tangle
 
-Register identity to Tangle.
+Register identity to Tangle. **(The identity registration will take about 1-2 mins for now.)**
+
+Keep the `seed` for updaeing/revoking the public keys of the idenity in the future.
 
 ```
 POST /api/did
