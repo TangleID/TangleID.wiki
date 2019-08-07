@@ -10,15 +10,21 @@ GET /api/did/:did
 
 ```json
 {
-  "@context": "https://w3id.org/did/v1",
-  "id": "did:tangleid:5iJBRLHzr7BoKqUBcA9kbRGSPQ8ygTKTvArkoXyHRFfzoYy5V9GyPu6aLxd9LazPLhS3kmeXv",
+  "@context": [
+    "https://w3id.org/did/v1",
+    "https://w3id.org/security/v2"
+  ],
+  "id": "did:tangle:5iAEsDp78nquj69oGeV8R9zV5YTkytQogwJC7fW8YQYSqxgz3Fha5zMbELujvh6gWoLR8U2UD",
   "publicKey": [
     {
-      "id": "did:tangleid:5iJBRLHzr7BoKqUBcA9kbRGSPQ8ygTKTvArkoXyHRFfzoYy5V9GyPu6aLxd9LazPLhS3kmeXv#keys-1",
+      "id": "did:tangle:5iAEsDp78nquj69oGeV8R9zV5YTkytQogwJC7fW8YQYSqxgz3Fha5zMbELujvh6gWoLR8U2UD#keys-1",
       "type": "RsaVerificationKey2018",
-      "controller": "did:tangleid:5iJBRLHzr7BoKqUBcA9kbRGSPQ8ygTKTvArkoXyHRFfzoYy5V9GyPu6aLxd9LazPLhS3kmeXv",
-      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC6TYAiJ87nyRyzfW9y1F9hRA9O\nZFQzHEj77CFzKkJ2FwbY7yCs4ErzbC5vTULOO5nfxr4c9csPee/OiM71NFrdxYu6\nOaqQE5+nl2hbatkqCX/D3lt3EjjGtwBZXQs5oo4pU5EbGIA6+GOjxQtmbheW7GJP\n76VGR8pYEmNWqzT5WwIDAQAB\n-----END PUBLIC KEY-----\n"
+      "controller": "did:tangle:5iAEsDp78nquj69oGeV8R9zV5YTkytQogwJC7fW8YQYSqxgz3Fha5zMbELujvh6gWoLR8U2UD",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAy15Ep4bglh0pYbnWsDr5\n4akhlljsE/Or1qbMj89ADoUZR1CjlZ9mtx32LrjRFbrzQjMSuUEAb/n4wOpeQyds\n5FbXOJlp/Le2glh/eiifEVtMhd4oHi21r/BEcl0bxo+fSKPhKz+g+kVSvdOHhf4Y\n3jBWoj37eeCJssKUc/2G0Y5GRPgLazy3NRkQHivfna1oD3JSw1D6YG7JnYcyop2Q\n1jjYonMQ+mMTJAoVQtpYvaNH9Eq70Ho4+xj6Dl2ImlGxiL5sIn+RkAJujchn1Bud\nVunIry+brbt95e+cjuyloSldisjbZafssLdCmevoQDsiyoe/DpKtvoudE0SC/YSa\nKQIDAQAB\n-----END PUBLIC KEY-----\n"
     }
+  ],
+  "assertionMethod": [
+    "did:tangle:5iAEsDp78nquj69oGeV8R9zV5YTkytQogwJC7fW8YQYSqxgz3Fha5zMbELujvh6gWoLR8U2UD#keys-1"
   ]
 }
 ```
@@ -27,5 +33,5 @@ GET /api/did/:did
 
 ```bash
 $ curl -X GET \
-  https://demokits.biilabs.io/api/did/did:tangleid:Miq5tMGiQ9KPiZYxkmeaFCggpATWriRQBonX32jkSpb8AX3PB3TuRPn9mNHuQjtcVtXcTkmb6M
+  https://demokits.biilabs.io/api/did/did:tangle:5iAEsDp78nquj69oGeV8R9zV5YTkytQogwJC7fW8YQYSqxgz3Fha5zMbELujvh6gWoLR8U2UD
 ```
