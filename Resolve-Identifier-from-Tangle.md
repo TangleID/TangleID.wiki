@@ -1,6 +1,6 @@
-### Resolve Identity from Tangle
+### Resolve Identifier from Tangle
 
-Resolve the identity from Tangle.
+Resolve the Identifier from Tangle.
 
 ```
 GET /api/did/:did
