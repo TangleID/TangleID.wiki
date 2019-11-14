@@ -1,3 +1,3 @@
 - API Reference
   - [Register Identity](Register-Identity-to-Tangle)
-  - [Resolve Identity](Resolve-Identity-from-Tangle)
+  - [Resolve Identity](Resolve-Identifier-from-Tangle)
